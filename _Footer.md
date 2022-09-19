@@ -1,1 +1,1 @@
-ad
+twoja stara
