@@ -58,3 +58,7 @@ while (true)
     lightSwitch.Fire(Trigger.Pressed);
 }
 ```
+
+## State and trigger types
+
+Although states and triggers are often declared as `enum` types, they don't need to be. The [OnOffExample example project](https://github.com/dotnet-state-machine/stateless/blob/dev/example/OnOffExample/Program.cs) shows a similar example to the one shown above, but its states are defined as `string`s and its trigger uses `char`.
